@@ -1,0 +1,23 @@
+# Variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Laravel
+vendor/
+
+# React
+node_modules/
+dist/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editor
+.vscode/
+.idea/
+
+# Logs
+*.log
